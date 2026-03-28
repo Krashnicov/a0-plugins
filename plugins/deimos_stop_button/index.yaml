@@ -1,0 +1,7 @@
+title: DeimosAI Stop Button
+description: Adds a Stop Agent button to the Agent Zero chat input toolbar for immediate one-click agent termination.
+github: https://github.com/Deimos-AI/deimos_stop_button
+tags:
+  - tools
+  - agents
+  - web
